@@ -1,0 +1,11 @@
+name: My First Workflow
+on: [push] # Runs every time you push code
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest # The type of virtual machine it runs on
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4 # Copies your code into the runner
+      - name: Run a greeting
+        run: echo "Hello! Your workflow is running successfully."
